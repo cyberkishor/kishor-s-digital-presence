@@ -1,8 +1,14 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "kishor-digital-presence",
+  "name": "kishor-s-digital-presence",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-03",
-  "pages_build_output_dir": "./dist",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
   "observability": {
     "enabled": true,
     "traces": {

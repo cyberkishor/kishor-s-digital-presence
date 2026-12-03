@@ -1,20 +1,16 @@
 import { ImageResponse } from 'workers-og';
 import { createElement as h } from 'react';
 
-interface Env {
-  ASSETS?: Fetcher;
-}
-
 // Fonts cached between warm invocations on the same isolate.
 let fontRegular: ArrayBuffer | undefined;
 let fontBold: ArrayBuffer | undefined;
 
-function fetchAsset(origin: string, path: string, env?: Env): Promise<Response> {
+function fetchAsset(origin: string, path: string, env: Env): Promise<Response> {
   const targetUrl = new URL(path, origin).toString();
-  return env?.ASSETS ? env.ASSETS.fetch(new Request(targetUrl)) : fetch(targetUrl);
+  return env.ASSETS.fetch(new Request(targetUrl));
 }
 
-async function getFonts(origin: string, env?: Env): Promise<[ArrayBuffer, ArrayBuffer]> {
+async function getFonts(origin: string, env: Env): Promise<[ArrayBuffer, ArrayBuffer]> {
   if (!fontRegular || !fontBold) {
     [fontRegular, fontBold] = await Promise.all([
       fetchAsset(origin, '/fonts/inter-400.ttf', env).then((r) => r.arrayBuffer()),
@@ -34,7 +30,7 @@ function arrayBufferToBase64(buffer: ArrayBuffer): string {
   return btoa(binary);
 }
 
-export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
+async function handleOgRequest(request: Request, env: Env): Promise<Response> {
   const { searchParams, origin } = new URL(request.url);
 
   const title = searchParams.get('title') || 'Portfolio';
@@ -283,4 +279,14 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
       },
     },
   );
-};
+}
+
+export default {
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const url = new URL(request.url);
+    if (url.pathname === '/api/og' && request.method === 'GET') {
+      return handleOgRequest(request, env);
+    }
+    return env.ASSETS.fetch(request);
+  },
+} satisfies ExportedHandler<Env>;
