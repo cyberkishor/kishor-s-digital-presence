@@ -56,7 +56,7 @@ export function AdminLayout({ children }: AdminLayoutProps) {
     try {
       const res = await fetch(DEPLOY_HOOK, { method: 'POST' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      toast.success('Deployment triggered — Vercel is building...');
+      toast.success('Deployment triggered — site is rebuilding...');
     } catch (err) {
       toast.error(`Deploy failed: ${err instanceof Error ? err.message : String(err)}`);
     } finally {
@@ -167,7 +167,7 @@ export function AdminLayout({ children }: AdminLayoutProps) {
             className="w-full justify-start gap-2.5 px-3 h-9 text-sm text-muted-foreground hover:text-foreground disabled:opacity-50"
             onClick={handleDeploy}
             disabled={deploying}
-            title={DEPLOY_HOOK ? 'Deploy to Vercel' : 'VITE_DEPLOY_HOOK_URL not set'}
+            title={DEPLOY_HOOK ? 'Trigger site deploy' : 'VITE_DEPLOY_HOOK_URL not set'}
           >
             {deploying
               ? <Loader2 className="w-4 h-4 shrink-0 animate-spin" />

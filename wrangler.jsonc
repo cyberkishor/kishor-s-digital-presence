@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kishor-digital-presence",
+  "compatibility_date": "2026-12-03",
+  "pages_build_output_dir": "./dist",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
