@@ -6,7 +6,7 @@ excerpt: "From tinkering with Python in 2009 to founding OctSpace, contributing 
 cover: "/blog/images/journey-cover.svg"
 readTime: "7 min read"
 category: "Career"
-status: "published"
+status: "draft"
 featured: "false"
 ---
 
