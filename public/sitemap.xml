@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kishorkumarmahato.com.np/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/blog</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,7 +73,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorkumarmahato.com.np/blog/django-get-current-user-globally</loc>
+    <loc>https://kishorkumarmahato.com.np/blog/django-get-current-user-globally-in-the-project</loc>
     <lastmod>2015-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -85,7 +85,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorkumarmahato.com.np/blog/django-admin-list-display-links</loc>
+    <loc>https://kishorkumarmahato.com.np/blog/django-model-admin-get_list_display_links</loc>
     <lastmod>2015-06-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -97,7 +97,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kishorkumarmahato.com.np/blog/django-imagefield-show-image-admin</loc>
+    <loc>https://kishorkumarmahato.com.np/blog/django-imagefield-show-image</loc>
     <lastmod>2015-03-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -188,85 +188,85 @@
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/clonify-ui-library-platform</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/powrbot-saas-data-automation</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/pollarise-polling-platform</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/ontreat-restaurant-platform</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/clonify-figma-plugin</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/clonify-framer-plugin</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/prezlock-shopify-store</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/gamer-gear-direct</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/vital-origin-shopify-store</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/optimal-for-life-shopify</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/yeti-pet-shopify-store</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/himalayan-travels-wordpress</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/spin2win-wordpress-plugin</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kishorkumarmahato.com.np/projects/edd-paddle-integration</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -23,6 +23,8 @@ import ProjectEditor from "./pages/admin/ProjectEditor";
 import SiteSettingsPage from "./pages/admin/SiteSettings";
 import { ProtectedRoute } from "./components/admin/ProtectedRoute";
 import { ThemeConfig } from "./components/ThemeConfig";
+import { GoogleAnalytics } from "./components/GoogleAnalytics";
+import { LegacyBlogRedirect } from "./components/LegacyBlogRedirect";
 import { siteSettings } from "@/lib/siteSettings";
 
 const queryClient = new QueryClient();
@@ -32,6 +34,7 @@ const App = () => (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider attribute="class" defaultTheme={siteSettings.defaultTheme || "system"} enableSystem>
         <ThemeConfig />
+        <GoogleAnalytics />
         <TooltipProvider>
         <Toaster />
         <Sonner />
@@ -40,6 +43,18 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/blog" element={<Blog />} />
+            <Route
+              path="/blog/django-get-current-user-globally"
+              element={<Navigate to="/blog/django-get-current-user-globally-in-the-project" replace />}
+            />
+            <Route
+              path="/blog/django-admin-list-display-links"
+              element={<Navigate to="/blog/django-model-admin-get_list_display_links" replace />}
+            />
+            <Route
+              path="/blog/django-imagefield-show-image-admin"
+              element={<Navigate to="/blog/django-imagefield-show-image" replace />}
+            />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/projects/:slug" element={<ProjectDetail />} />
@@ -58,6 +73,7 @@ const App = () => (
             <Route path="/admin/portfolio" element={<Navigate to="/admin/portfolio/personal" replace />} />
             <Route path="/admin/portfolio/:section" element={<ProtectedRoute><PortfolioEditor /></ProtectedRoute>} />
 
+            <Route path="/:slug" element={<LegacyBlogRedirect />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>

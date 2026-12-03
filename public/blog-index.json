@@ -120,12 +120,12 @@
     "featured": false
   },
   {
-    "title": "Django Get Current User Globally",
-    "slug": "django-get-current-user-globally",
+    "title": "Django: Get Current User Globally in the Project",
+    "slug": "django-get-current-user-globally-in-the-project",
     "date": "2015-07-07",
-    "excerpt": "Access the authenticated user from anywhere in your Django project using middleware.",
+    "excerpt": "Access the current authenticated user globally anywhere in your Django project — in models, signals, and utility functions — using middleware and contextvars.",
     "cover": "/blog/images/django-cover.jpg",
-    "readTime": "5 min read",
+    "readTime": "6 min read",
     "category": "Django",
     "status": "published",
     "featured": false
@@ -142,10 +142,10 @@
     "featured": false
   },
   {
-    "title": "Django Admin get_list_display_links",
-    "slug": "django-admin-list-display-links",
+    "title": "Django ModelAdmin: Control Clickable Links with get_list_display_links",
+    "slug": "django-model-admin-get_list_display_links",
     "date": "2015-06-05",
-    "excerpt": "Dynamically control clickable columns in Django admin based on user permissions.",
+    "excerpt": "Dynamically control which columns are clickable links in Django ModelAdmin changelists using get_list_display_links based on user roles and permissions.",
     "cover": "/blog/images/django-cover.jpg",
     "readTime": "4 min read",
     "category": "Django",
@@ -164,10 +164,10 @@
     "featured": false
   },
   {
-    "title": "Django ImageField Show Image in Admin",
-    "slug": "django-imagefield-show-image-admin",
+    "title": "Django ImageField: Show Image Previews in Admin & Forms",
+    "slug": "django-imagefield-show-image",
     "date": "2015-03-30",
-    "excerpt": "Display ImageField as actual image thumbnails in Django admin.",
+    "excerpt": "Display Django ImageField thumbnails and previews cleanly in Django admin changelists, detail forms, and custom widgets using format_html.",
     "cover": "/blog/images/django-cover.jpg",
     "readTime": "5 min read",
     "category": "Django",

@@ -21,7 +21,7 @@ export function SEO({
   publishedTime,
   author = siteSettings.siteName,
 }: SEOProps) {
-  const { siteName, siteTitle, siteUrl, siteDescription, ogImage, favicon, keywords, googleAnalyticsId } = siteSettings;
+  const { siteName, siteTitle, siteUrl, siteDescription, ogImage, favicon, keywords } = siteSettings;
 
   const defaultTitle = siteTitle || `${siteName} | Senior Full-Stack & Shopify Developer`;
   const fullTitle = title ? `${title} | ${siteName}` : defaultTitle;
@@ -58,11 +58,6 @@ export function SEO({
       {/* Favicon (dynamic) */}
       <link rel="icon" type="image/png" href={favicon} />
       <link rel="apple-touch-icon" href={favicon} />
-
-      {/* Google Analytics */}
-      {googleAnalyticsId && (
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`} />
-      )}
 
       {/* Open Graph */}
       <meta property="og:title" content={fullTitle} />

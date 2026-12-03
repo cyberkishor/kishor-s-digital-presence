@@ -1,4 +1,178 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/django-get-current-user-globally",
+      "destination": "/blog/django-get-current-user-globally-in-the-project",
+      "permanent": true
+    },
+    {
+      "source": "/blog/django-admin-list-display-links",
+      "destination": "/blog/django-model-admin-get_list_display_links",
+      "permanent": true
+    },
+    {
+      "source": "/blog/django-imagefield-show-image-admin",
+      "destination": "/blog/django-imagefield-show-image",
+      "permanent": true
+    },
+    {
+      "source": "/django-get-current-user-globally",
+      "destination": "/blog/django-get-current-user-globally-in-the-project",
+      "permanent": true
+    },
+    {
+      "source": "/django-admin-list-display-links",
+      "destination": "/blog/django-model-admin-get_list_display_links",
+      "permanent": true
+    },
+    {
+      "source": "/django-imagefield-show-image-admin",
+      "destination": "/blog/django-imagefield-show-image",
+      "permanent": true
+    },
+    {
+      "source": "/requirements-documents-155",
+      "destination": "/blog/requirements-documents-155",
+      "permanent": true
+    },
+    {
+      "source": "/building-scalable-shopify-apps",
+      "destination": "/blog/building-scalable-shopify-apps",
+      "permanent": true
+    },
+    {
+      "source": "/django-vs-nodejs",
+      "destination": "/blog/django-vs-nodejs",
+      "permanent": true
+    },
+    {
+      "source": "/client-communication",
+      "destination": "/blog/client-communication",
+      "permanent": true
+    },
+    {
+      "source": "/upload-image-with-resize-php",
+      "destination": "/blog/upload-image-with-resize-php",
+      "permanent": true
+    },
+    {
+      "source": "/custom-upload-image-wordpress",
+      "destination": "/blog/custom-upload-image-wordpress",
+      "permanent": true
+    },
+    {
+      "source": "/django-realtime-notifications-swampdragon",
+      "destination": "/blog/django-realtime-notifications-swampdragon",
+      "permanent": true
+    },
+    {
+      "source": "/django-dumpdata-loaddata",
+      "destination": "/blog/django-dumpdata-loaddata",
+      "permanent": true
+    },
+    {
+      "source": "/django-custom-validation-filefield",
+      "destination": "/blog/django-custom-validation-filefield",
+      "permanent": true
+    },
+    {
+      "source": "/django-get-current-user-globally-in-the-project",
+      "destination": "/blog/django-get-current-user-globally-in-the-project",
+      "permanent": true
+    },
+    {
+      "source": "/install-mod-wsgi-mac",
+      "destination": "/blog/install-mod-wsgi-mac",
+      "permanent": true
+    },
+    {
+      "source": "/django-model-admin-get_list_display_links",
+      "destination": "/blog/django-model-admin-get_list_display_links",
+      "permanent": true
+    },
+    {
+      "source": "/django-check-user-group-templatetags",
+      "destination": "/blog/django-check-user-group-templatetags",
+      "permanent": true
+    },
+    {
+      "source": "/django-imagefield-show-image",
+      "destination": "/blog/django-imagefield-show-image",
+      "permanent": true
+    },
+    {
+      "source": "/django-translation-urls-locale-switching",
+      "destination": "/blog/django-translation-urls-locale-switching",
+      "permanent": true
+    },
+    {
+      "source": "/titanium-hiding-action-bar",
+      "destination": "/blog/titanium-hiding-action-bar",
+      "permanent": true
+    },
+    {
+      "source": "/wordpress-thickbox-implementation",
+      "destination": "/blog/wordpress-thickbox-implementation",
+      "permanent": true
+    },
+    {
+      "source": "/php-jquery-dynamic-fields",
+      "destination": "/blog/php-jquery-dynamic-fields",
+      "permanent": true
+    },
+    {
+      "source": "/javascript-open-background-tab",
+      "destination": "/blog/javascript-open-background-tab",
+      "permanent": true
+    },
+    {
+      "source": "/javascript-image-dimensions",
+      "destination": "/blog/javascript-image-dimensions",
+      "permanent": true
+    },
+    {
+      "source": "/javascript-email-validation",
+      "destination": "/blog/javascript-email-validation",
+      "permanent": true
+    },
+    {
+      "source": "/javascript-mouse-hover-message",
+      "destination": "/blog/javascript-mouse-hover-message",
+      "permanent": true
+    },
+    {
+      "source": "/jquery-text-separator-plugin",
+      "destination": "/blog/jquery-text-separator-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/php-email-validation",
+      "destination": "/blog/php-email-validation",
+      "permanent": true
+    },
+    {
+      "source": "/tinymce-image-upload-ajax-filemanager",
+      "destination": "/blog/tinymce-image-upload-ajax-filemanager",
+      "permanent": true
+    },
+    {
+      "source": "/php-variable-in-javascript",
+      "destination": "/blog/php-variable-in-javascript",
+      "permanent": true
+    },
+    {
+      "source": "/install-sh-files-linux",
+      "destination": "/blog/install-sh-files-linux",
+      "permanent": true
+    },
+    {
+      "source": "/jquery-autocomplete-php-mysql",
+      "destination": "/blog/jquery-autocomplete-php-mysql",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
